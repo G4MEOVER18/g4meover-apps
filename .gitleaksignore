@@ -1,0 +1,5 @@
+# Gepruefte Fehlalarme der Geheimnissuche (Arbeitsbaum, --no-git). Format datei:regel:zeile.
+# Geprueft 2026-12-18: Alpha-Vantage-Schluessel aus dem Upstream-Code (Momentum-Apps / FlipTrader,
+# FlipLibrary), dort oeffentlich eingecheckt - kein eigener Schluessel. Jeder neue Fund blockiert weiter.
+flip_trader/callback/flip_trader_callback.c:generic-api-key:84
+flip_library/callback/flip_library_callback.c:generic-api-key:469
