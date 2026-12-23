@@ -1,4 +1,7 @@
 # Momentum-Apps
+
+> ***Tools for the Terminally Curious.***
+
 Bundle of external apps tweaked for [Momentum Firmware](https://github.com/Next-Flip/Momentum-Firmware).
 
 > [!IMPORTANT]
@@ -6,6 +9,9 @@ Bundle of external apps tweaked for [Momentum Firmware](https://github.com/Next-
 > This repository serves only as a way to keep them updated and maintained easier.
 
 ### Why?
+
+> *Small Instruments. Greater Possibilities.*
+
 Many apps included in Momentum are modified (some lots more than others). This includes:
 - Removing/tweaking icons and/or their usages to **support our Asset Packs system**
 - Removing duplicate keyboard implementations to **use our extended system keyboard**
@@ -40,3 +46,7 @@ This process is assisted by `.subtrees/add.py`, if the specified subtree path al
 After this, you will just need to resolve the conflicts (content differences between remotes) manually to keep the best of both, and commit.
 If you're an app developer wanting to add your app, or a third party who wants to include something they find useful, you don't need to bother with this process.
 We will do it for you, just add from a single remote URL, or simply make an issue requesting an app to be added!
+
+---
+
+<p align="center"><em>Curiosity in Executable Form.</em></p>
